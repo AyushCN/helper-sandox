@@ -1,0 +1,12 @@
+{
+  "name": "sample-api-sandbox-app",
+  "version": "1.0.0",
+  "description": "A workable sample app for API Sandbox platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
