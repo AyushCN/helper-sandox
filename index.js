@@ -116,11 +116,11 @@ app.get('/', (req, res) => {
         <p>Your workspace is running inside an isolated Docker container configured and managed dynamically by the API Sandbox platform.</p>
         
         <div class="links">
-          <a href="/api/hello" class="link-card">
+          <a href="./api/hello" class="link-card">
             <h3>GET /api/hello</h3>
             <p>Simple JSON greeting response.</p>
           </a>
-          <a href="/api/info" class="link-card">
+          <a href="./api/info" class="link-card">
             <h3>GET /api/info</h3>
             <p>System metrics & uptime stats.</p>
           </a>
